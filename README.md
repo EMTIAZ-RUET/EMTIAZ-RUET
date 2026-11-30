@@ -1,12 +1,10 @@
-<a href="https://emtiaz-ahmed.pages.dev"><img src="assets/banner-v2.png" alt="Emtiaz Uddin Ahmed: Machine Learning Engineer at Tulip Tech and independent AI researcher. I study how AI systems fail under real-world conditions, and how to catch those failures without retraining." width="100%"></a>
+<img src="assets/banner-v2.png" alt="Emtiaz Uddin Ahmed: Machine Learning Engineer at Tulip Tech and independent AI researcher. I study how AI systems fail under real-world conditions, and how to catch those failures without retraining." width="100%">
 
 <p align="center">
-  <a href="https://emtiaz-ahmed.pages.dev"><img src="https://img.shields.io/badge/Website-emtiaz--ahmed.pages.dev-2560b1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://scholar.google.com/citations?user=VrW9A5EAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-papers-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
   <a href="https://huggingface.co/EMTIAZZ"><img src="https://img.shields.io/badge/Hugging%20Face-EMTIAZZ-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
   <a href="https://linkedin.com/in/emtiazuddinahmed"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:emtiaz4546@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-c2391a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://emtiaz-ahmed.pages.dev/cv/Emtiaz_Uddin_Ahmed_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-555?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV"></a>
 </p>
 
 <p align="center">
