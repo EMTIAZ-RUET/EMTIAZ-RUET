@@ -1,4 +1,4 @@
-<a href="https://emtiaz-ahmed.pages.dev"><img src="assets/banner.png" alt="Emtiaz Uddin Ahmed: Machine Learning Engineer at Tulip Tech and independent AI researcher. I study how AI systems fail under real-world conditions, and how to catch those failures without retraining." width="100%"></a>
+<a href="https://emtiaz-ahmed.pages.dev"><img src="assets/banner-v2.png" alt="Emtiaz Uddin Ahmed: Machine Learning Engineer at Tulip Tech and independent AI researcher. I study how AI systems fail under real-world conditions, and how to catch those failures without retraining." width="100%"></a>
 
 <p align="center">
   <a href="https://emtiaz-ahmed.pages.dev"><img src="https://img.shields.io/badge/Website-emtiaz--ahmed.pages.dev-2560b1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
