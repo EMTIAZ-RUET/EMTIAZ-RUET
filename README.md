@@ -1,4 +1,4 @@
-<a href="https://emtiaz-ahmed.pages.dev"><img src="assets/banner.png" alt="Emtiaz Uddin Ahmed: Senior Machine Learning Engineer at Tulip Tech and independent AI researcher. I study how AI systems fail under real-world conditions, and how to catch those failures without retraining." width="100%"></a>
+<a href="https://emtiaz-ahmed.pages.dev"><img src="assets/banner.png" alt="Emtiaz Uddin Ahmed: Machine Learning Engineer at Tulip Tech and independent AI researcher. I study how AI systems fail under real-world conditions, and how to catch those failures without retraining." width="100%"></a>
 
 <p align="center">
   <a href="https://emtiaz-ahmed.pages.dev"><img src="https://img.shields.io/badge/Website-emtiaz--ahmed.pages.dev-2560b1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
@@ -54,8 +54,8 @@
 
 | | Role | When | Highlight |
 |---|---|---|---|
-| <img src="assets/logos/tulip.png" width="22" alt=""> | **Senior ML Engineer**, [Tulip Tech](https://tulip-tech.com/) | Apr 2026 – now | Ask Empathika, an agentic RAG assistant for care |
-| <img src="assets/logos/markopolo.png" width="22" alt=""> | **Senior ML Engineer**, [Markopolo AI](https://markopolo.ai/) | Sep 2025 – Mar 2026 | Voice AI: cost per call from $0.13 to $0.02 |
+| <img src="assets/logos/tulip.png" width="22" alt=""> | **ML Engineer**, [Tulip Tech](https://tulip-tech.com/) | Apr 2026 – now | Ask Empathika, an agentic RAG assistant for care |
+| <img src="assets/logos/markopolo.png" width="22" alt=""> | **ML Engineer**, [Markopolo AI](https://markopolo.ai/) | Sep 2025 – Mar 2026 | Voice AI: cost per call from $0.13 to $0.02 |
 | <img src="assets/logos/brainstation.png" width="22" alt=""> | **ML Engineer**, [Brainstation 23](https://brainstation-23.com/) | Jul 2023 – Aug 2025 | License-plate detection, 97% accuracy |
 | <img src="assets/logos/ruet.png" width="22" alt=""> | **B.Sc. CSE**, [RUET](https://www.ruet.ac.bd/) | 2022 | ICPC Asia Dhaka Regional: 33rd |
 
