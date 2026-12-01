@@ -8,6 +8,11 @@
 </p>
 
 <p align="center">
+  <a href="https://huggingface.co/spaces/EMTIAZZ/bangladeshi-bangla-tts-hub"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Femtiazz-hf-stats.pages.dev%2Fapi%2Fdownloads&style=for-the-badge" alt="Total downloads of my models and datasets on Hugging Face (live)"></a>
+  <a href="https://huggingface.co/spaces/EMTIAZZ/bangladeshi-bangla-tts-hub"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Femtiazz-hf-stats.pages.dev%2Fapi%2Fdownloads%3Fperiod%3D30d&style=for-the-badge" alt="Hugging Face downloads in the last 30 days (live)"></a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=EMTIAZ-RUET&color=6b4fd8&style=flat-square&label=profile+views" alt="Profile views">
   <img src="https://img.shields.io/github/followers/EMTIAZ-RUET?style=flat-square&color=2560b1&label=followers" alt="Followers">
   <img src="https://img.shields.io/github/stars/EMTIAZ-RUET?style=flat-square&color=f2c94c&label=stars" alt="Stars">
@@ -21,7 +26,7 @@
     <td width="50%"><a href="https://huggingface.co/papers/2610.09211"><img src="assets/card-banglabox.png" alt="BanglaBox paper: 300K-clip corpus and zero-shot voice cloning" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://huggingface.co/spaces/EMTIAZZ/bangladeshi-bangla-tts-hub"><img src="assets/card-huggingface.png" alt="Hugging Face EMTIAZZ: 9 Bangla TTS models, datasets and live demos" width="100%"></a></td>
+    <td width="50%"><a href="https://huggingface.co/spaces/EMTIAZZ/bangladeshi-bangla-tts-hub"><img src="assets/card-huggingface-v2.png" alt="Hugging Face EMTIAZZ: 9 Bangla TTS models, 13K+ downloads, datasets and live demos" width="100%"></a></td>
     <td width="50%"><a href="https://github.com/EMTIAZ-RUET/Telephonic-AI-Agent-E"><img src="assets/card-telephony.png" alt="Telephonic AI Agent: enterprise telephony with real-time speech and LLM conversations" width="100%"></a></td>
   </tr>
   <tr>
